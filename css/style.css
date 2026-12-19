@@ -47,9 +47,9 @@
   .app-name{font-size:14.5px; font-weight:600; letter-spacing:-.025em; line-height:1.2; white-space:nowrap}
   @media (min-width:680px){
     .home-view{padding-top:44px}
-    .home-head{max-width:760px; margin:0 auto; padding:0 12px}
-    .launcher{max-width:760px; padding-top:34px}
-    .app{flex:0 0 25%; max-width:200px; padding-bottom:34px}
+    .home-head{max-width:720px; margin:0 auto; padding:0 12px}
+    .launcher{max-width:720px; padding-top:34px}
+    .app{flex:0 0 33.333%; max-width:240px; padding-bottom:30px}
     .app-icon{width:150px; border-radius:34px}
     .app-name{font-size:16px}
   }
@@ -65,7 +65,8 @@
   /* ── tool screens ── */
   .tool-view{padding-top:max(14px, env(safe-area-inset-top))}
   .wrap{max-width:640px; margin:0 auto; padding:0 16px calc(30px + env(safe-area-inset-bottom))}
-  .tool-head{display:flex; align-items:center; gap:12px; padding:4px 0 14px}
+  .tool-head{display:flex; flex-direction:column; align-items:stretch; gap:10px; padding:4px 0 14px}
+  .tool-top{display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px}
   .tool-head h2{margin:0; font-size:20px; font-weight:800; letter-spacing:-.03em; line-height:1.2}
   .back{display:inline-flex; align-items:center; gap:3px; height:46px; padding:0 15px 0 9px; border-radius:23px;
     background:var(--card); color:var(--text); font-size:15px; font-weight:700; transition:transform .12s ease-out; flex:none}
@@ -221,6 +222,18 @@
   .toast.on{opacity:1; transform:translate(-50%, 0)}
 
 /* ═══════════════ multi-page website additions ═══════════════ */
+/* ── 자매 사이트(체크돈) 이동 버튼 — 체크돈의 '딱툴 →' 버튼과 대칭 ── */
+.peer-btn{display:inline-flex; align-items:center; gap:4px; min-height:38px; padding:0 12px; border-radius:999px;
+  background:var(--card); color:var(--text); border:1px solid var(--track);
+  box-shadow:0 1px 2px rgba(17,24,39,.06), 0 4px 14px rgba(17,24,39,.07);
+  font-size:12.5px; font-weight:700; letter-spacing:-.02em; text-decoration:none; white-space:nowrap; flex:none; margin-left:auto;
+  transition:transform .12s ease-out}
+.peer-btn:active{transform:scale(.96)}
+.home-head-row{display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px}
+.head-right{display:flex; align-items:center; gap:8px; min-width:0}
+@media (max-width:600px){ .site-head .site-nav{display:none} }
+.foot-row{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px}
+.site-foot .peer-btn{min-height:40px; font-size:13px}
 a.app{text-decoration:none}
 a.back{text-decoration:none; box-shadow:0 1px 2px rgba(17,24,39,.06), 0 4px 14px rgba(17,24,39,.07)}
 .tool-head h1{margin:0; min-width:0; font-size:clamp(17px, 4.9vw, 20px); font-weight:800; letter-spacing:-.03em; line-height:1.2}

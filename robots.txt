@@ -1,0 +1,5 @@
+# 딱툴 robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://monkeygard.github.io/ddaktool/sitemap.xml

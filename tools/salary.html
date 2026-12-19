@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>시급 · 주휴수당 · 알바 실수령액 계산기 | 딱툴</title>
+<meta name="description" content="시급·근무시간·근무일수를 넣으면 월 급여, 주휴수당, 야간수당, 3.3% 공제와 4대보험 약 9.4% 공제 후 예상 실수령액을 계산합니다. 2026년 최저임금 10,320원 기준.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://monkeygard.github.io/ddaktool/tools/salary.html">
+<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
+<meta name="application-name" content="딱툴">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="딱툴">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="시급 · 주휴수당 · 알바 실수령액 계산기 | 딱툴">
+<meta property="og:description" content="시급·근무시간·근무일수를 넣으면 월 급여, 주휴수당, 야간수당, 3.3% 공제와 4대보험 약 9.4% 공제 후 예상 실수령액을 계산합니다. 2026년 최저임금 10,320원 기준.">
+<meta property="og:url" content="https://monkeygard.github.io/ddaktool/tools/salary.html">
+<meta property="og:image" content="https://monkeygard.github.io/ddaktool/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="딱툴 — 매일 쓰는 도구 8개, 한 번에">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="시급 · 주휴수당 · 알바 실수령액 계산기 | 딱툴">
+<meta name="twitter:description" content="시급·근무시간·근무일수를 넣으면 월 급여, 주휴수당, 야간수당, 3.3% 공제와 4대보험 약 9.4% 공제 후 예상 실수령액을 계산합니다. 2026년 최저임금 10,320원 기준.">
+<meta name="twitter:image" content="https://monkeygard.github.io/ddaktool/og-image.png">
+<link rel="stylesheet" href="../css/style.css">
+<!-- Google AdSense 승인 후 아래 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX 를 본인 게시자 ID로 바꾸세요.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "딱툴 홈", "item": "https://monkeygard.github.io/ddaktool/"}, {"@type": "ListItem", "position": 2, "name": "시급 · 알바 계산기", "item": "https://monkeygard.github.io/ddaktool/tools/salary.html"}]}, {"@type": "SoftwareApplication", "name": "시급 · 알바 계산기", "url": "https://monkeygard.github.io/ddaktool/tools/salary.html", "description": "시급·근무시간·근무일수를 넣으면 월 급여, 주휴수당, 야간수당, 3.3% 공제와 4대보험 약 9.4% 공제 후 예상 실수령액을 계산합니다. 2026년 최저임금 10,320원 기준.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web browser", "browserRequirements": "JavaScript", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://monkeygard.github.io/ddaktool/#website"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, {"@type": "FAQPage", "inLanguage": "ko-KR", "mainEntity": [{"@type": "Question", "name": "주휴수당은 언제 받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "1주에 15시간 이상 일하고, 근로계약으로 정한 주 소정근로일을 모두 출근(개근)하면 주휴수당을 받을 수 있습니다. 주휴수당은 시급 × (주 근무시간 ÷ 5)로 계산하며, 주 40시간을 넘는 경우에는 40시간을 기준으로 상한이 적용됩니다. 주휴수당은 5인 미만 사업장에도 적용됩니다."}}, {"@type": "Question", "name": "3.3% 공제와 4대보험 공제 중 어떤 걸 봐야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "아르바이트·프리랜서로 3.3% 원천징수 계약을 했다면 3.3% 공제 값을, 4대보험에 가입된 근로자라면 4대보험 약 9.4% 공제 값을 참고하세요. 실제 공제 금액은 소득·보험료율·면제 여부에 따라 달라집니다."}}, {"@type": "Question", "name": "야간수당은 어떻게 계산되나요?", "acceptedAnswer": {"@type": "Answer", "text": "야간 근무(오후 10시 ~ 다음 날 오전 6시)에는 시간당 50% 이상을 가산합니다. 이 계산기는 야간 근무시간에 1.5배를 적용하며, 상시 5인 이상 사업장에 해당하는 경우를 기준으로 합니다. 5인 미만 사업장은 가산수당 의무가 다를 수 있습니다."}}, {"@type": "Question", "name": "계산 결과가 실제 월급과 다를 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 이 계산기는 한 달을 4.345주(365 ÷ 7 ÷ 12)로 환산한 예상치이며, 실제 근무일수·휴일·세금·4대보험 요율·식대 등에 따라 달라질 수 있습니다. 정확한 금액은 급여명세서나 고용노동부·근로복지공단 안내를 확인하세요."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#tool">본문 바로가기</a>
+<main id="tool">
+<div class="wrap">
+<header class="tool-head">
+<a class="back" href="../index.html" aria-label="전체 도구(홈)으로 돌아가기"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>전체 도구</a>
+<h1>시급 · 알바 계산기</h1>
+</header>
+<div class="tool-body">
+        <div class="card">
+          <div class="wg">
+            <label><span>시급</span><div class="fw"><input class="field" id="w-h" type="number" inputmode="numeric" value="10320" min="0"><span>원</span></div></label>
+            <label><span>하루 근무시간</span><div class="fw"><input class="field" id="w-d" type="number" inputmode="decimal" value="8" min="0" step="0.5"><span>시간</span></div></label>
+            <label><span>주 근무일수</span><div class="fw"><input class="field" id="w-w" type="number" inputmode="numeric" value="5" min="0" max="7" step="1"><span>일</span></div></label>
+            <label><span>야간 근무(하루)</span><div class="fw"><input class="field" id="w-n" type="number" inputmode="decimal" value="0" min="0" step="0.5"><span>시간</span></div></label>
+          </div>
+        </div>
+        <div class="card">
+          <div class="cap">월 예상 실수령액</div>
+          <div class="paygrid">
+            <div class="payopt">
+              <div class="tag">3.3% 공제</div>
+              <div class="big"><span id="w-net33">—</span><span class="unit">원</span></div>
+              <div class="cap">공제 <span id="w-ded33">—</span>원</div>
+            </div>
+            <div class="payopt">
+              <div class="tag">4대보험 약 9.4%</div>
+              <div class="big"><span id="w-net4">—</span><span class="unit">원</span></div>
+              <div class="cap">공제 <span id="w-ded4">—</span>원</div>
+            </div>
+          </div>
+          <div class="stats">
+            <div class="stat"><span class="k">기본급 (월)</span><span class="v"><b id="w-base">—</b>원</span></div>
+            <div class="stat"><span class="k">야간수당 (월)</span><span class="v"><b id="w-night">—</b>원</span></div>
+            <div class="stat"><span class="k">주휴수당 (월)</span><span class="v"><b id="w-allow">—</b>원</span></div>
+            <div class="stat"><span class="k">월 총급여</span><span class="v"><b id="w-total">—</b>원</span></div>
+          </div>
+          <div class="cap note" id="w-note"></div>
+          <div class="cap" style="margin-top:4px">한 달 4.345주 기준 · 4대보험은 근로자 부담 약 9.4%로 계산했어요</div>
+        </div>
+</div>
+<div class="ad-slot" hidden aria-hidden="true">광고 영역</div>
+</div>
+<section class="guide" aria-labelledby="guide-h">
+<div class="wrap">
+<nav class="crumb" aria-label="현재 위치"><a href="../index.html">홈</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">시급 · 알바 계산기</span></nav>
+<h2 id="guide-h">시급 · 알바 계산기 사용법</h2>
+<p>시급, 하루 근무시간, 주 근무일수, 야간 근무시간을 넣어 월 급여와 주휴수당·야간수당, 예상 실수령액을 계산하는 방법입니다.</p>
+<div class="guide-card"><ol class="steps"><li><div><b>시급 입력</b><span>시급을 입력합니다. 기본값은 2026년 최저임금 10,320원입니다.</span></div></li><li><div><b>근무 조건 입력</b><span>하루 근무시간, 주 근무일수, 야간 근무시간(하루)을 입력합니다.</span></div></li><li><div><b>예상 급여 확인</b><span>기본급·야간수당·주휴수당·월 총급여와 함께 3.3% 공제와 4대보험 약 9.4% 공제 후 예상 실수령액을 보여줍니다.</span></div></li><li><div><b>주휴수당 안내 확인</b><span>주 15시간 이상이면 주휴수당이 포함되고, 15시간 미만이면 제외된다는 안내가 표시됩니다.</span></div></li></ol></div>
+
+<h2>2026년 최저임금 기준</h2>
+<div class="table-wrap"><table class="ref"><caption>표 1. 2026년 적용 최저임금</caption><thead><tr><th scope="col">구분</th><th scope="col">금액</th></tr></thead><tbody><tr><th scope="row">2026년 시간급 최저임금</th><td>10,320원</td></tr><tr><th scope="row">월 환산액 (주 40시간, 월 209시간 기준)</th><td>2,156,880원</td></tr><tr><th scope="row">2025년 시간급 최저임금 (비교)</th><td>10,030원</td></tr></tbody></table></div><p class="table-note">월 환산 기준시간 209시간 = (주 소정근로 40시간 + 유급주휴 8시간) × 365 ÷ 7 ÷ 12. 출처: 고용노동부 「2026년 적용 최저임금 고시」(2026. 1. 1. ~ 12. 31. 적용).</p>
+<h2>급여 계산 기준</h2>
+<div class="table-wrap"><table class="ref"><caption>표 2. 항목별 계산 방법</caption><thead><tr><th scope="col">항목</th><th scope="col">계산 방법</th></tr></thead><tbody><tr><th scope="row">기본급</th><td>시급 × (하루 근무시간 − 야간시간) × 주 근무일수 × 4.345주</td></tr><tr><th scope="row">야간수당</th><td>시급 × 야간시간 × 1.5 × 주 근무일수 × 4.345주 (상시 5인 이상 사업장 기준)</td></tr><tr><th scope="row">주휴수당</th><td>주 15시간 이상 근무 시: 시급 × (주 근무시간 ÷ 5). 주 40시간을 넘으면 40시간 기준으로 상한</td></tr><tr><th scope="row">3.3% 공제</th><td>프리랜서·사업소득 원천징수 기준: 월 총급여 × 3.3%</td></tr><tr><th scope="row">4대보험 약 9.4%</th><td>근로자 부담: 국민연금 4.5% + 건강보험 3.545% + 장기요양 0.4591% + 고용보험 0.9% ≈ 9.4%</td></tr><tr><th scope="row">월 환산 주수</th><td>365 ÷ 7 ÷ 12 ≈ 4.345주</td></tr></tbody></table></div>
+<h2>계산 예시</h2>
+<ul class="example-list">
+  <li><b>시급 10,320원 · 하루 8시간 · 주 5일 (야간 0시간)</b> <span>→ 주 40시간, 주휴수당 포함 주급 495,360원 · 월 총급여 2,152,457원<br>3.3% 공제 후 2,081,426원 (공제 71,031원) / 4대보험 약 9.4% 공제 후 1,950,126원 (공제 202,331원)</span></li>
+  <li><b>같은 조건에서 하루 2시간 야간 근무</b> <span>→ 월 총급여 2,376,671원 · 3.3% 공제 후 2,298,241원 / 4대보험 공제 후 2,153,264원</span></li>
+</ul>
+<h2>자주 묻는 질문 (FAQ)</h2>
+<div class="faq"><details><summary>Q. 주휴수당은 언제 받을 수 있나요?</summary><div class="a"><p>1주에 15시간 이상 일하고, 근로계약으로 정한 주 소정근로일을 모두 출근(개근)하면 주휴수당을 받을 수 있습니다. 주휴수당은 시급 × (주 근무시간 ÷ 5)로 계산하며, 주 40시간을 넘는 경우에는 40시간을 기준으로 상한이 적용됩니다. 주휴수당은 5인 미만 사업장에도 적용됩니다.</p></div></details><details><summary>Q. 3.3% 공제와 4대보험 공제 중 어떤 걸 봐야 하나요?</summary><div class="a"><p>아르바이트·프리랜서로 3.3% 원천징수 계약을 했다면 3.3% 공제 값을, 4대보험에 가입된 근로자라면 4대보험 약 9.4% 공제 값을 참고하세요. 실제 공제 금액은 소득·보험료율·면제 여부에 따라 달라집니다.</p></div></details><details><summary>Q. 야간수당은 어떻게 계산되나요?</summary><div class="a"><p>야간 근무(오후 10시 ~ 다음 날 오전 6시)에는 시간당 50% 이상을 가산합니다. 이 계산기는 야간 근무시간에 1.5배를 적용하며, 상시 5인 이상 사업장에 해당하는 경우를 기준으로 합니다. 5인 미만 사업장은 가산수당 의무가 다를 수 있습니다.</p></div></details><details><summary>Q. 계산 결과가 실제 월급과 다를 수 있나요?</summary><div class="a"><p>네. 이 계산기는 한 달을 4.345주(365 ÷ 7 ÷ 12)로 환산한 예상치이며, 실제 근무일수·휴일·세금·4대보험 요율·식대 등에 따라 달라질 수 있습니다. 정확한 금액은 급여명세서나 고용노동부·근로복지공단 안내를 확인하세요.</p></div></details></div>
+<p class="guide-note">이 계산기는 단순화한 예상치입니다. 실제 급여는 근무일수·유·무급 휴일·세액·보험료율·식대 등에 따라 달라질 수 있으니 급여명세서와 고용노동부·근로복지공단 안내를 함께 확인하세요.</p>
+<div class="ad-slot" hidden aria-hidden="true">광고 영역</div>
+<h2>관련 도구</h2>
+<div class="rel-grid"><a class="rel-card" href="percent.html"><span class="rel-ico"><svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><linearGradient id="ric-percent" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3EDD8A"/><stop offset="1" stop-color="#12A85C"/></linearGradient></defs>
+            <rect width="100" height="100" fill="url(#ric-percent)"/>
+            <circle cx="33" cy="33" r="9.5" fill="none" stroke="#fff" stroke-width="7"/>
+            <circle cx="67" cy="67" r="9.5" fill="none" stroke="#fff" stroke-width="7"/>
+            <line x1="71" y1="27" x2="29" y2="73" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+          </svg></span><b>퍼센트 계산기</b><span>할인율·증감률 계산</span></a><a class="rel-card" href="age.html"><span class="rel-ico"><svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><linearGradient id="ric-age" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC552"/><stop offset="1" stop-color="#F08A0C"/></linearGradient></defs>
+            <rect width="100" height="100" fill="url(#ric-age)"/>
+            <rect x="18" y="78" width="64" height="7" rx="3.5" fill="#fff" opacity=".9"/>
+            <rect x="22" y="56" width="56" height="24" rx="7" fill="#fff"/>
+            <rect x="31" y="42" width="38" height="18" rx="6" fill="#FFF1CC"/>
+            <rect x="36" y="25" width="5" height="20" rx="2.5" fill="#fff"/>
+            <rect x="47.5" y="23" width="5" height="22" rx="2.5" fill="#fff"/>
+            <rect x="59" y="25" width="5" height="20" rx="2.5" fill="#fff"/>
+            <circle cx="38.5" cy="20" r="4.4" fill="#FFF06A"/>
+            <circle cx="50" cy="17.5" r="4.4" fill="#FFF06A"/>
+            <circle cx="61.5" cy="20" r="4.4" fill="#FFF06A"/>
+          </svg></span><b>만 나이 계산기</b><span>만 나이·띠·별자리</span></a><a class="rel-card" href="char-count.html"><span class="rel-ico"><svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><linearGradient id="ric-char-count" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FA2FF"/><stop offset="1" stop-color="#2B66DB"/></linearGradient></defs>
+            <rect width="100" height="100" fill="url(#ric-char-count)"/>
+            <rect x="24" y="16" width="52" height="68" rx="11" fill="#fff"/>
+            <text x="44" y="57" text-anchor="middle" font-family="Pretendard,-apple-system,'Apple SD Gothic Neo',sans-serif" font-weight="800" font-size="30" fill="#2B66DB">가</text>
+            <rect x="61" y="35" width="4.5" height="24" rx="2.25" fill="#2B66DB"/>
+            <rect x="33" y="66" width="34" height="4" rx="2" fill="#BBD3FF"/>
+            <rect x="33" y="74" width="22" height="4" rx="2" fill="#BBD3FF"/>
+          </svg></span><b>글자수 세기</b><span>글자수·바이트·원고지</span></a><a class="rel-card" href="dday.html"><span class="rel-ico"><svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><linearGradient id="ric-dday" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6D82"/><stop offset="1" stop-color="#E02C4E"/></linearGradient></defs>
+            <rect width="100" height="100" fill="url(#ric-dday)"/>
+            <rect x="16" y="24" width="68" height="61" rx="13" fill="#fff"/>
+            <rect x="31" y="13" width="7" height="17" rx="3.5" fill="#fff"/>
+            <rect x="62" y="13" width="7" height="17" rx="3.5" fill="#fff"/>
+            <text x="50" y="71" text-anchor="middle" font-family="Pretendard,-apple-system,'Apple SD Gothic Neo',sans-serif" font-weight="900" font-size="38" fill="#E02C4E">D</text>
+          </svg></span><b>디데이 · 날짜 계산기</b><span>D-Day·기념일·날짜 차이</span></a></div>
+</div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="site-foot-in">
+    <nav aria-label="사이트 안내">
+      <a href="../index.html">홈</a>
+      <a href="../about.html">딱툴 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+      <a href="../contact.html">문의하기</a>
+    </nav>
+    <p class="brandline">딱툴 — 매일 쓰는 도구 8개, 한 번에.</p>
+    <p>모든 도구는 브라우저 안에서만 동작하며 입력한 내용을 서버로 보내지 않습니다. 계산·변환 결과는 참고용이며 법률·세무·재무 등의 전문적인 조언이 아닙니다.</p>
+    <p>© <span data-year>2026</span> 딱툴. All rights reserved.</p>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="../js/common.js" defer></script>
+<script src="../js/tools/salary.js" defer></script>
+</body>
+</html>

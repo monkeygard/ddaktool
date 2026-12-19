@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>퍼센트 계산기 · 할인율 · 증감률 | 딱툴</title>
+<meta name="description" content="A의 B% 계산, A는 B의 몇 %, 증감률, 할인 후 가격(할인액)을 입력 즉시 계산하는 무료 퍼센트 계산기입니다. 설치·가입 없이 스마트폰과 PC에서 바로 사용하세요.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://monkeygard.github.io/ddaktool/tools/percent.html">
+<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
+<meta name="application-name" content="딱툴">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="딱툴">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="퍼센트 계산기 · 할인율 · 증감률 | 딱툴">
+<meta property="og:description" content="A의 B% 계산, A는 B의 몇 %, 증감률, 할인 후 가격(할인액)을 입력 즉시 계산하는 무료 퍼센트 계산기입니다. 설치·가입 없이 스마트폰과 PC에서 바로 사용하세요.">
+<meta property="og:url" content="https://monkeygard.github.io/ddaktool/tools/percent.html">
+<meta property="og:image" content="https://monkeygard.github.io/ddaktool/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="딱툴 — 매일 쓰는 도구 8개, 한 번에">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="퍼센트 계산기 · 할인율 · 증감률 | 딱툴">
+<meta name="twitter:description" content="A의 B% 계산, A는 B의 몇 %, 증감률, 할인 후 가격(할인액)을 입력 즉시 계산하는 무료 퍼센트 계산기입니다. 설치·가입 없이 스마트폰과 PC에서 바로 사용하세요.">
+<meta name="twitter:image" content="https://monkeygard.github.io/ddaktool/og-image.png">
+<link rel="stylesheet" href="../css/style.css">
+<!-- Google AdSense 승인 후 아래 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX 를 본인 게시자 ID로 바꾸세요.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "딱툴 홈", "item": "https://monkeygard.github.io/ddaktool/"}, {"@type": "ListItem", "position": 2, "name": "퍼센트 계산기", "item": "https://monkeygard.github.io/ddaktool/tools/percent.html"}]}, {"@type": "SoftwareApplication", "name": "퍼센트 계산기", "url": "https://monkeygard.github.io/ddaktool/tools/percent.html", "description": "A의 B% 계산, A는 B의 몇 %, 증감률, 할인 후 가격(할인액)을 입력 즉시 계산하는 무료 퍼센트 계산기입니다. 설치·가입 없이 스마트폰과 PC에서 바로 사용하세요.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web browser", "browserRequirements": "JavaScript", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://monkeygard.github.io/ddaktool/#website"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, {"@type": "FAQPage", "inLanguage": "ko-KR", "mainEntity": [{"@type": "Question", "name": "할인가와 할인율은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "할인 후 가격은 원가 × (1 − 할인율 ÷ 100), 할인액은 원가 × 할인율 ÷ 100입니다. 화면의 \"원가에서 B% 할인하면\" 칸에 원가와 할인율을 넣으면 할인액과 최종 가격을 동시에 보여줍니다."}}, {"@type": "Question", "name": "증감률이 계산되지 않아요.", "acceptedAnswer": {"@type": "Answer", "text": "증감률은 (이후 값 − 이전 값) ÷ 이전 값 × 100으로 계산합니다. 이전 값이 0이면 나눌 수 없어 계산할 수 없다는 안내가 나옵니다. 기준이 되는 이전 값을 확인해 주세요."}}, {"@type": "Question", "name": "퍼센트(%)와 퍼센트포인트(%p)는 어떻게 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "2%에서 3%로 오른 경우 변화율은 +50%이고 차이는 1%p입니다. 증감률 칸은 변화율(%)을 보여주므로, 두 값의 차이 자체를 볼 때는 직접 뺄셈을 사용하세요."}}, {"@type": "Question", "name": "소수점이 있는 퍼센트도 계산되나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 3.5%처럼 소수를 입력해도 계산되며, 결과는 소수점 둘째 자리까지 반올림해 보여줍니다. 입력한 값은 서버로 전송되지 않고 브라우저 안에서만 계산됩니다."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#tool">본문 바로가기</a>
+<main id="tool">
+<div class="wrap">
+<header class="tool-head">
+<a class="back" href="../index.html" aria-label="전체 도구(홈)으로 돌아가기"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>전체 도구</a>
+<h1>퍼센트 계산기</h1>
+</header>
+<div class="tool-body">
+        <div class="card pctc">
+          <div class="pt">A의 B%는?</div>
+          <div class="pi">
+            <input class="field" id="p1a" type="number" inputmode="decimal" placeholder="A" aria-label="A">
+            <div class="fw"><input class="field" id="p1b" type="number" inputmode="decimal" placeholder="B" aria-label="B 퍼센트"><span>%</span></div>
+          </div>
+          <div class="po"><span class="cap">결과</span><b id="r1">—</b></div>
+        </div>
+        <div class="card pctc">
+          <div class="pt">A는 B의 몇 %?</div>
+          <div class="pi">
+            <input class="field" id="p2a" type="number" inputmode="decimal" placeholder="A (부분)" aria-label="A 부분">
+            <input class="field" id="p2b" type="number" inputmode="decimal" placeholder="B (전체)" aria-label="B 전체">
+          </div>
+          <div class="po"><span class="cap">결과</span><b id="r2">—</b></div>
+        </div>
+        <div class="card pctc">
+          <div class="pt">A에서 B로 증감률</div>
+          <div class="pi">
+            <input class="field" id="p3a" type="number" inputmode="decimal" placeholder="A (이전)" aria-label="A 이전 값">
+            <input class="field" id="p3b" type="number" inputmode="decimal" placeholder="B (이후)" aria-label="B 이후 값">
+          </div>
+          <div class="po"><span class="cap">결과</span><b id="r3">—</b></div>
+        </div>
+        <div class="card pctc">
+          <div class="pt">원가에서 B% 할인하면</div>
+          <div class="pi">
+            <input class="field" id="p4a" type="number" inputmode="decimal" placeholder="원가 A" aria-label="원가">
+            <div class="fw"><input class="field" id="p4b" type="number" inputmode="decimal" placeholder="할인율 B" aria-label="할인율"><span>%</span></div>
+          </div>
+          <div class="po"><span class="cap" id="s4"></span><b id="r4">—</b></div>
+        </div>
+</div>
+<div class="ad-slot" hidden aria-hidden="true">광고 영역</div>
+</div>
+<section class="guide" aria-labelledby="guide-h">
+<div class="wrap">
+<nav class="crumb" aria-label="현재 위치"><a href="../index.html">홈</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">퍼센트 계산기</span></nav>
+<h2 id="guide-h">퍼센트 계산기 사용법</h2>
+<p>퍼센트 계산기로 A의 B%, 부분 비율, 증감률, 할인 후 가격을 한 화면에서 계산하는 방법입니다.</p>
+<div class="guide-card"><ol class="steps"><li><div><b>A의 B%는?</b><span>값 A와 퍼센트 B를 넣으면 A × B ÷ 100을 계산합니다. 예: 20,000의 15% → 3,000</span></div></li><li><div><b>A는 B의 몇 %?</b><span>부분 값 A와 전체 값 B를 넣으면 A ÷ B × 100을 계산합니다. 예: 30은 200의 15%</span></div></li><li><div><b>A에서 B로 증감률</b><span>이전 값 A와 이후 값 B를 넣으면 (B − A) ÷ A × 100을 계산해 ▲/▼와 함께 보여줍니다.</span></div></li><li><div><b>할인 후 가격</b><span>원가와 할인율을 넣으면 할인액과 할인 후 최종 가격을 함께 계산합니다.</span></div></li></ol></div>
+
+<h2>퍼센트 계산 공식</h2>
+<div class="table-wrap"><table class="ref"><caption>표 1. 상황별 계산 공식과 예시</caption><thead><tr><th scope="col">계산</th><th scope="col">공식</th><th scope="col">예시</th></tr></thead><tbody><tr><th scope="row">A의 B%</th><td>A × B ÷ 100</td><td>20,000의 15% = 3,000</td></tr><tr><th scope="row">A는 B의 몇 %</th><td>A ÷ B × 100</td><td>30은 200의 15%</td></tr><tr><th scope="row">증감률</th><td>(B − A) ÷ A × 100</td><td>50 → 70 = +40%</td></tr><tr><th scope="row">할인 후 가격</th><td>A × (1 − B ÷ 100)</td><td>20,000원 15% 할인 = 17,000원 (할인액 3,000원)</td></tr></tbody></table></div><p class="table-note">결과는 소수점 셋째 자리에서 반올림해 최대 소수점 둘째 자리까지 표시합니다.</p>
+<h2>자주 쓰는 계산 예시</h2>
+<ul class="example-list">
+  <li><b>20,000원 상품 30% 할인</b> <span>→ 할인액 6,000원, 최종 가격 14,000원</span></li>
+  <li><b>1,000명 중 250명</b> <span>→ 25%</span></li>
+  <li><b>시험 점수 80점 → 92점</b> <span>→ 증감률 +15%</span></li>
+  <li><b>월급 2,500,000원에서 3,000,000원</b> <span>→ 증감률 +20%</span></li>
+  <li><b>정가 39,900원, 15% 세일</b> <span>→ 할인액 5,985원, 최종 33,915원</span></li>
+</ul>
+<p class="table-note">퍼센트(%)와 퍼센트포인트(%p)는 다릅니다. 예를 들어 금리가 2%에서 3%로 오르면 <b>증가율은 +50%</b>이지만 <b>차이는 1%p</b>입니다.</p>
+<h2>자주 묻는 질문 (FAQ)</h2>
+<div class="faq"><details><summary>Q. 할인가와 할인율은 어떻게 계산하나요?</summary><div class="a"><p>할인 후 가격은 <b>원가 × (1 − 할인율 ÷ 100)</b>, 할인액은 <b>원가 × 할인율 ÷ 100</b>입니다. 화면의 "원가에서 B% 할인하면" 칸에 원가와 할인율을 넣으면 할인액과 최종 가격을 동시에 보여줍니다.</p></div></details><details><summary>Q. 증감률이 계산되지 않아요.</summary><div class="a"><p>증감률은 (이후 값 − 이전 값) ÷ 이전 값 × 100으로 계산합니다. 이전 값이 0이면 나눌 수 없어 계산할 수 없다는 안내가 나옵니다. 기준이 되는 이전 값을 확인해 주세요.</p></div></details><details><summary>Q. 퍼센트(%)와 퍼센트포인트(%p)는 어떻게 다른가요?</summary><div class="a"><p>2%에서 3%로 오른 경우 변화율은 +50%이고 차이는 1%p입니다. 증감률 칸은 변화율(%)을 보여주므로, 두 값의 차이 자체를 볼 때는 직접 뺄셈을 사용하세요.</p></div></details><details><summary>Q. 소수점이 있는 퍼센트도 계산되나요?</summary><div class="a"><p>네. 3.5%처럼 소수를 입력해도 계산되며, 결과는 소수점 둘째 자리까지 반올림해 보여줍니다. 입력한 값은 서버로 전송되지 않고 브라우저 안에서만 계산됩니다.</p></div></details></div>
+<p class="guide-note">할인율 계산 시 할인 후 가격은 원 단위 아래에서 반올림되어 표시될 수 있습니다.</p>
+<div class="ad-slot" hidden aria-hidden="true">광고 영역</div>
+<h2>관련 도구</h2>
+<div class="rel-grid"><a class="rel-card" href="salary.html"><span class="rel-ico"><svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><linearGradient id="ric-salary" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26D4C4"/><stop offset="1" stop-color="#0D9C8E"/></linearGradient></defs>
+            <rect width="100" height="100" fill="url(#ric-salary)"/>
+            <circle cx="42" cy="45" r="26" fill="#fff"/>
+            <text x="42" y="56" text-anchor="middle" font-family="Pretendard,-apple-system,'Apple SD Gothic Neo',sans-serif" font-weight="900" font-size="29" fill="#0D9C8E">₩</text>
+            <circle cx="72" cy="70" r="19" fill="#12B2A3"/>
+            <circle cx="72" cy="70" r="15" fill="#fff"/>
+            <line x1="72" y1="70" x2="72" y2="61" stroke="#0D9C8E" stroke-width="3.4" stroke-linecap="round"/>
+            <line x1="72" y1="70" x2="79" y2="74" stroke="#0D9C8E" stroke-width="3.4" stroke-linecap="round"/>
+          </svg></span><b>시급 · 알바 계산기</b><span>주휴수당·실수령액</span></a><a class="rel-card" href="char-count.html"><span class="rel-ico"><svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><linearGradient id="ric-char-count" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FA2FF"/><stop offset="1" stop-color="#2B66DB"/></linearGradient></defs>
+            <rect width="100" height="100" fill="url(#ric-char-count)"/>
+            <rect x="24" y="16" width="52" height="68" rx="11" fill="#fff"/>
+            <text x="44" y="57" text-anchor="middle" font-family="Pretendard,-apple-system,'Apple SD Gothic Neo',sans-serif" font-weight="800" font-size="30" fill="#2B66DB">가</text>
+            <rect x="61" y="35" width="4.5" height="24" rx="2.25" fill="#2B66DB"/>
+            <rect x="33" y="66" width="34" height="4" rx="2" fill="#BBD3FF"/>
+            <rect x="33" y="74" width="22" height="4" rx="2" fill="#BBD3FF"/>
+          </svg></span><b>글자수 세기</b><span>글자수·바이트·원고지</span></a><a class="rel-card" href="dday.html"><span class="rel-ico"><svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><linearGradient id="ric-dday" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6D82"/><stop offset="1" stop-color="#E02C4E"/></linearGradient></defs>
+            <rect width="100" height="100" fill="url(#ric-dday)"/>
+            <rect x="16" y="24" width="68" height="61" rx="13" fill="#fff"/>
+            <rect x="31" y="13" width="7" height="17" rx="3.5" fill="#fff"/>
+            <rect x="62" y="13" width="7" height="17" rx="3.5" fill="#fff"/>
+            <text x="50" y="71" text-anchor="middle" font-family="Pretendard,-apple-system,'Apple SD Gothic Neo',sans-serif" font-weight="900" font-size="38" fill="#E02C4E">D</text>
+          </svg></span><b>디데이 · 날짜 계산기</b><span>D-Day·기념일·날짜 차이</span></a><a class="rel-card" href="age.html"><span class="rel-ico"><svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><linearGradient id="ric-age" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC552"/><stop offset="1" stop-color="#F08A0C"/></linearGradient></defs>
+            <rect width="100" height="100" fill="url(#ric-age)"/>
+            <rect x="18" y="78" width="64" height="7" rx="3.5" fill="#fff" opacity=".9"/>
+            <rect x="22" y="56" width="56" height="24" rx="7" fill="#fff"/>
+            <rect x="31" y="42" width="38" height="18" rx="6" fill="#FFF1CC"/>
+            <rect x="36" y="25" width="5" height="20" rx="2.5" fill="#fff"/>
+            <rect x="47.5" y="23" width="5" height="22" rx="2.5" fill="#fff"/>
+            <rect x="59" y="25" width="5" height="20" rx="2.5" fill="#fff"/>
+            <circle cx="38.5" cy="20" r="4.4" fill="#FFF06A"/>
+            <circle cx="50" cy="17.5" r="4.4" fill="#FFF06A"/>
+            <circle cx="61.5" cy="20" r="4.4" fill="#FFF06A"/>
+          </svg></span><b>만 나이 계산기</b><span>만 나이·띠·별자리</span></a></div>
+</div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="site-foot-in">
+    <nav aria-label="사이트 안내">
+      <a href="../index.html">홈</a>
+      <a href="../about.html">딱툴 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+      <a href="../contact.html">문의하기</a>
+    </nav>
+    <p class="brandline">딱툴 — 매일 쓰는 도구 8개, 한 번에.</p>
+    <p>모든 도구는 브라우저 안에서만 동작하며 입력한 내용을 서버로 보내지 않습니다. 계산·변환 결과는 참고용이며 법률·세무·재무 등의 전문적인 조언이 아닙니다.</p>
+    <p>© <span data-year>2026</span> 딱툴. All rights reserved.</p>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="../js/common.js" defer></script>
+<script src="../js/tools/percent.js" defer></script>
+</body>
+</html>

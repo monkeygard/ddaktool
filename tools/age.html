@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>만 나이 · 연 나이 · 띠 · 별자리 계산기 | 딱툴</title>
+<meta name="description" content="생년월일만 넣으면 만 나이, 연 나이, 띠, 별자리, 다음 생일 D-Day와 태어난 지 며칠인지까지 바로 계산합니다. 2023년 시행 만 나이 기준을 적용한 무료 계산기입니다.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://monkeygard.github.io/ddaktool/tools/age.html">
+<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
+<meta name="application-name" content="딱툴">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="딱툴">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="만 나이 · 연 나이 · 띠 · 별자리 계산기 | 딱툴">
+<meta property="og:description" content="생년월일만 넣으면 만 나이, 연 나이, 띠, 별자리, 다음 생일 D-Day와 태어난 지 며칠인지까지 바로 계산합니다. 2023년 시행 만 나이 기준을 적용한 무료 계산기입니다.">
+<meta property="og:url" content="https://monkeygard.github.io/ddaktool/tools/age.html">
+<meta property="og:image" content="https://monkeygard.github.io/ddaktool/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="딱툴 — 매일 쓰는 도구 8개, 한 번에">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="만 나이 · 연 나이 · 띠 · 별자리 계산기 | 딱툴">
+<meta name="twitter:description" content="생년월일만 넣으면 만 나이, 연 나이, 띠, 별자리, 다음 생일 D-Day와 태어난 지 며칠인지까지 바로 계산합니다. 2023년 시행 만 나이 기준을 적용한 무료 계산기입니다.">
+<meta name="twitter:image" content="https://monkeygard.github.io/ddaktool/og-image.png">
+<link rel="stylesheet" href="../css/style.css">
+<!-- Google AdSense 승인 후 아래 주석을 풀고 ca-pub-XXXXXXXXXXXXXXXX 를 본인 게시자 ID로 바꾸세요.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "딱툴 홈", "item": "https://monkeygard.github.io/ddaktool/"}, {"@type": "ListItem", "position": 2, "name": "만 나이 계산기", "item": "https://monkeygard.github.io/ddaktool/tools/age.html"}]}, {"@type": "SoftwareApplication", "name": "만 나이 계산기", "url": "https://monkeygard.github.io/ddaktool/tools/age.html", "description": "생년월일만 넣으면 만 나이, 연 나이, 띠, 별자리, 다음 생일 D-Day와 태어난 지 며칠인지까지 바로 계산합니다. 2023년 시행 만 나이 기준을 적용한 무료 계산기입니다.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web browser", "browserRequirements": "JavaScript", "inLanguage": "ko-KR", "isPartOf": {"@id": "https://monkeygard.github.io/ddaktool/#website"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}, {"@type": "FAQPage", "inLanguage": "ko-KR", "mainEntity": [{"@type": "Question", "name": "만 나이와 연 나이는 어떻게 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "만 나이는 출생일을 기준으로 생일이 지날 때마다 한 살씩 늘고, 연 나이는 현재 연도에서 출생 연도를 뺀 값이라 해가 바뀌면 한꺼번에 한 살씩 늘어납니다. 2023년 6월 28일부터 법·행정·일상에서 만 나이 사용이 통일되었습니다."}}, {"@type": "Question", "name": "띠는 양력 기준인가요, 음력 기준인가요?", "acceptedAnswer": {"@type": "Answer", "text": "이 계산기는 양력 출생 연도를 기준으로 띠를 계산합니다. 음력 설이나 입춘을 기준으로 띠를 나누는 방식과는 1~2월 출생자의 경우 결과가 다를 수 있습니다."}}, {"@type": "Question", "name": "별자리는 음력 생일도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 별자리는 양력 생일을 기준으로 계산합니다. 음력 생일만 안다면 양력 생일로 바꾼 뒤 입력해 주세요."}}, {"@type": "Question", "name": "다음 생일과 태어난 지 며칠은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "다음 생일은 올해 생일이 지났으면 내년 생일까지, 아직 지나지 않았으면 올해 생일까지 남은 일수를 보여줍니다. \"태어난 지 며칠\"은 출생일부터 오늘까지의 날짜 차이입니다."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#tool">본문 바로가기</a>
+<main id="tool">
+<div class="wrap">
+<header class="tool-head">
+<a class="back" href="../index.html" aria-label="전체 도구(홈)으로 돌아가기"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>전체 도구</a>
+<h1>만 나이 계산기</h1>
+</header>
+<div class="tool-body">
+        <div class="card">
+          <label class="cap" for="a-birth">생년월일</label>
+          <input class="field" type="date" id="a-birth" min="1900-01-01" style="margin-top:6px">
+        </div>
+        <div class="card">
+          <div class="cap">만 나이</div>
+          <div class="big"><span id="a-age">—</span><span class="unit">세</span></div>
+          <div class="stats">
+            <div class="stat"><span class="k">연 나이</span><span class="v"><b id="a-yeon">—</b> 세</span></div>
+            <div class="stat"><span class="k">띠</span><span class="v"><b id="a-zodiac">—</b></span></div>
+            <div class="stat"><span class="k">별자리</span><span class="v"><b id="a-star">—</b></span></div>
+            <div class="stat"><span class="k">다음 생일</span><span class="v"><b id="a-bday">—</b></span></div>
+          </div>
+          <div class="cap note" id="a-note">생년월일을 고르면 만 나이·띠·별자리·다음 생일을 바로 알려드려요</div>
+        </div>
+</div>
+<div class="ad-slot" hidden aria-hidden="true">광고 영역</div>
+</div>
+<section class="guide" aria-labelledby="guide-h">
+<div class="wrap">
+<nav class="crumb" aria-label="현재 위치"><a href="../index.html">홈</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">만 나이 계산기</span></nav>
+<h2 id="guide-h">만 나이 계산기 사용법</h2>
+<p>생년월일로 만 나이, 연 나이, 띠, 별자리, 다음 생일까지 남은 일수, 태어난 지 며칠인지 계산하는 방법과 기준입니다.</p>
+<div class="guide-card"><ol class="steps"><li><div><b>생년월일 선택</b><span>생년월일 칸에서 태어난 날짜를 고르면 모든 결과가 바로 계산됩니다.</span></div></li><li><div><b>만 나이·연 나이</b><span>만 나이는 생일이 지날 때마다 한 살씩 늘어나는 기준 나이이고, 연 나이는 현재 연도에서 출생 연도를 뺀 나이입니다.</span></div></li><li><div><b>띠·별자리</b><span>출생 연도를 기준으로 한 12간지 띠와, 양력 생일 기준 별자리를 함께 보여줍니다.</span></div></li><li><div><b>다음 생일·태어난 지 N일</b><span>다음 생일까지 남은 일수(D-Day)와 출생일부터 오늘까지 지난 일수를 보여줍니다.</span></div></li></ol></div>
+
+<h2>만 나이·연 나이 계산 기준</h2>
+<div class="table-wrap"><table class="ref"><caption>표 1. 항목별 계산 기준 (예: 2000년 1월 1일생, 2026년 12월 19일 기준)</caption><thead><tr><th scope="col">구분</th><th scope="col">계산 방법</th><th scope="col">예시 결과</th></tr></thead><tbody><tr><th scope="row">만 나이</th><td>현재 연도 − 출생 연도, 생일이 지나지 않았으면 1을 뺌</td><td>만 26세</td></tr><tr><th scope="row">연 나이</th><td>현재 연도 − 출생 연도</td><td>26세</td></tr><tr><th scope="row">띠</th><td>출생 연도 기준 12간지 (쥐·소·호랑이·토끼·용·뱀·말·양·원숭이·닭·개·돼지)</td><td>용띠</td></tr><tr><th scope="row">별자리</th><td>양력 생일 기준 구간</td><td>염소자리</td></tr><tr><th scope="row">다음 생일</th><td>다음 생일까지 남은 일수</td><td>D-13</td></tr></tbody></table></div><p class="table-note">2023년 6월 28일부터 「행정기본법」·「민법」 개정으로 행정·법률·일상에서 만 나이 사용이 통일되었습니다. 이 계산기는 만 나이를 기본으로 연 나이를 함께 보여줍니다.</p>
+<h2>별자리 기준표 (양력)</h2>
+<div class="table-wrap"><table class="ref"><caption>표 2. 생일 구간별 별자리</caption><thead><tr><th scope="col">별자리</th><th scope="col">기간</th></tr></thead><tbody><tr><th scope="row">염소자리</th><td>12월 22일 ~ 1월 19일</td></tr><tr><th scope="row">물병자리</th><td>1월 20일 ~ 2월 18일</td></tr><tr><th scope="row">물고기자리</th><td>2월 19일 ~ 3월 20일</td></tr><tr><th scope="row">양자리</th><td>3월 21일 ~ 4월 19일</td></tr><tr><th scope="row">황소자리</th><td>4월 20일 ~ 5월 20일</td></tr><tr><th scope="row">쌍둥이자리</th><td>5월 21일 ~ 6월 21일</td></tr><tr><th scope="row">게자리</th><td>6월 22일 ~ 7월 22일</td></tr><tr><th scope="row">사자자리</th><td>7월 23일 ~ 8월 22일</td></tr><tr><th scope="row">처녀자리</th><td>8월 23일 ~ 9월 22일</td></tr><tr><th scope="row">천칭자리</th><td>9월 23일 ~ 10월 22일</td></tr><tr><th scope="row">전갈자리</th><td>10월 23일 ~ 11월 22일</td></tr><tr><th scope="row">사수자리</th><td>11월 23일 ~ 12월 21일</td></tr></tbody></table></div><p class="table-note">별자리는 양력 생일을 기준으로 합니다. 음력 생일만 알고 있다면 양력으로 바꾼 뒤 입력하세요.</p>
+<h2>자주 묻는 질문 (FAQ)</h2>
+<div class="faq"><details><summary>Q. 만 나이와 연 나이는 어떻게 다른가요?</summary><div class="a"><p>만 나이는 출생일을 기준으로 생일이 지날 때마다 한 살씩 늘고, 연 나이는 현재 연도에서 출생 연도를 뺀 값이라 해가 바뀌면 한꺼번에 한 살씩 늘어납니다. 2023년 6월 28일부터 법·행정·일상에서 만 나이 사용이 통일되었습니다.</p></div></details><details><summary>Q. 띠는 양력 기준인가요, 음력 기준인가요?</summary><div class="a"><p>이 계산기는 양력 출생 연도를 기준으로 띠를 계산합니다. 음력 설이나 입춘을 기준으로 띠를 나누는 방식과는 1~2월 출생자의 경우 결과가 다를 수 있습니다.</p></div></details><details><summary>Q. 별자리는 음력 생일도 되나요?</summary><div class="a"><p>아니요. 별자리는 양력 생일을 기준으로 계산합니다. 음력 생일만 안다면 양력 생일로 바꾼 뒤 입력해 주세요.</p></div></details><details><summary>Q. 다음 생일과 태어난 지 며칠은 어떻게 계산하나요?</summary><div class="a"><p>다음 생일은 올해 생일이 지났으면 내년 생일까지, 아직 지나지 않았으면 올해 생일까지 남은 일수를 보여줍니다. "태어난 지 며칠"은 출생일부터 오늘까지의 날짜 차이입니다.</p></div></details></div>
+<p class="guide-note">띠는 양력 출생 연도를 기준으로 계산합니다. 음력 설이나 입춘을 기준으로 띠를 나누는 전통 방식과는 연초에 태어난 경우 결과가 다를 수 있습니다.</p>
+<div class="ad-slot" hidden aria-hidden="true">광고 영역</div>
+<h2>관련 도구</h2>
+<div class="rel-grid"><a class="rel-card" href="dday.html"><span class="rel-ico"><svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><linearGradient id="ric-dday" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6D82"/><stop offset="1" stop-color="#E02C4E"/></linearGradient></defs>
+            <rect width="100" height="100" fill="url(#ric-dday)"/>
+            <rect x="16" y="24" width="68" height="61" rx="13" fill="#fff"/>
+            <rect x="31" y="13" width="7" height="17" rx="3.5" fill="#fff"/>
+            <rect x="62" y="13" width="7" height="17" rx="3.5" fill="#fff"/>
+            <text x="50" y="71" text-anchor="middle" font-family="Pretendard,-apple-system,'Apple SD Gothic Neo',sans-serif" font-weight="900" font-size="38" fill="#E02C4E">D</text>
+          </svg></span><b>디데이 · 날짜 계산기</b><span>D-Day·기념일·날짜 차이</span></a><a class="rel-card" href="salary.html"><span class="rel-ico"><svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><linearGradient id="ric-salary" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26D4C4"/><stop offset="1" stop-color="#0D9C8E"/></linearGradient></defs>
+            <rect width="100" height="100" fill="url(#ric-salary)"/>
+            <circle cx="42" cy="45" r="26" fill="#fff"/>
+            <text x="42" y="56" text-anchor="middle" font-family="Pretendard,-apple-system,'Apple SD Gothic Neo',sans-serif" font-weight="900" font-size="29" fill="#0D9C8E">₩</text>
+            <circle cx="72" cy="70" r="19" fill="#12B2A3"/>
+            <circle cx="72" cy="70" r="15" fill="#fff"/>
+            <line x1="72" y1="70" x2="72" y2="61" stroke="#0D9C8E" stroke-width="3.4" stroke-linecap="round"/>
+            <line x1="72" y1="70" x2="79" y2="74" stroke="#0D9C8E" stroke-width="3.4" stroke-linecap="round"/>
+          </svg></span><b>시급 · 알바 계산기</b><span>주휴수당·실수령액</span></a><a class="rel-card" href="percent.html"><span class="rel-ico"><svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><linearGradient id="ric-percent" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3EDD8A"/><stop offset="1" stop-color="#12A85C"/></linearGradient></defs>
+            <rect width="100" height="100" fill="url(#ric-percent)"/>
+            <circle cx="33" cy="33" r="9.5" fill="none" stroke="#fff" stroke-width="7"/>
+            <circle cx="67" cy="67" r="9.5" fill="none" stroke="#fff" stroke-width="7"/>
+            <line x1="71" y1="27" x2="29" y2="73" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+          </svg></span><b>퍼센트 계산기</b><span>할인율·증감률 계산</span></a><a class="rel-card" href="char-count.html"><span class="rel-ico"><svg viewBox="0 0 100 100" aria-hidden="true">
+            <defs><linearGradient id="ric-char-count" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5FA2FF"/><stop offset="1" stop-color="#2B66DB"/></linearGradient></defs>
+            <rect width="100" height="100" fill="url(#ric-char-count)"/>
+            <rect x="24" y="16" width="52" height="68" rx="11" fill="#fff"/>
+            <text x="44" y="57" text-anchor="middle" font-family="Pretendard,-apple-system,'Apple SD Gothic Neo',sans-serif" font-weight="800" font-size="30" fill="#2B66DB">가</text>
+            <rect x="61" y="35" width="4.5" height="24" rx="2.25" fill="#2B66DB"/>
+            <rect x="33" y="66" width="34" height="4" rx="2" fill="#BBD3FF"/>
+            <rect x="33" y="74" width="22" height="4" rx="2" fill="#BBD3FF"/>
+          </svg></span><b>글자수 세기</b><span>글자수·바이트·원고지</span></a></div>
+</div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="site-foot-in">
+    <nav aria-label="사이트 안내">
+      <a href="../index.html">홈</a>
+      <a href="../about.html">딱툴 소개</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+      <a href="../contact.html">문의하기</a>
+    </nav>
+    <p class="brandline">딱툴 — 매일 쓰는 도구 8개, 한 번에.</p>
+    <p>모든 도구는 브라우저 안에서만 동작하며 입력한 내용을 서버로 보내지 않습니다. 계산·변환 결과는 참고용이며 법률·세무·재무 등의 전문적인 조언이 아닙니다.</p>
+    <p>© <span data-year>2026</span> 딱툴. All rights reserved.</p>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="../js/common.js" defer></script>
+<script src="../js/tools/age.js" defer></script>
+</body>
+</html>

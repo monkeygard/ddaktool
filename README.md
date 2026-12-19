@@ -1,13 +1,13 @@
 # 딱툴 (DdakTool) — 정적 멀티페이지 웹사이트
 
-미니앱(`mini-apps/ddak-tool/index.html`)으로 검증한 8개 도구를 실제 인터넷 배포용 정적 사이트로 옮긴 것입니다.
+미니앱(`mini-apps/ddak-tool/index.html`)으로 검증한 9개 도구를 실제 인터넷 배포용 정적 사이트로 옮긴 것입니다.
 SEO(고유 title·description·canonical·OG·JSON-LD·sitemap·robots)와 Google AdSense 승인에 필요한 구조(필수 4개 페이지, 충분한 안내·FAQ 콘텐츠, 광고 슬롯)를 갖췄습니다.
 
 ## 폴더 구조
 
 ```
 web-ddaktool/
-├── index.html                 스마트폰 홈 화면 스타일 8개 앱 아이콘 런처 (+ 소개 섹션)
+├── index.html                 스마트폰 홈 화면 스타일 9개 앱 아이콘 런처 (+ 소개 섹션)
 ├── about.html                 딱툴 소개
 ├── privacy.html               개인정보처리방침 (Google AdSense 쿠키·맞춤광고 안내 포함)
 ├── terms.html                 이용약관 · 계산 결과 면책조항
@@ -20,11 +20,12 @@ web-ddaktool/
 │   ├── age.html               만 나이 · 연 나이 · 띠 · 별자리 계산기
 │   ├── salary.html            시급 · 주휴수당 · 알바 실수령액 계산기
 │   ├── qrcode.html            무료 QR코드 1초 생성기
-│   └── image-compress.html    사진 용량 줄이기 · 증명사진 비율 자르기
+│   ├── image-compress.html    사진 용량 줄이기 · 증명사진 비율 자르기
+│   └── compound.html          복리 계산기 · 원금 회복(본전) 계산기 (수익·손실 복리)
 ├── css/style.css              공통 스타일 (미니앱 스타일 + 멀티페이지용 확장)
 ├── js/common.js               공통 유틸 (숫자 포맷, 토스트, 복사, data-copy)
 ├── js/qr.js                   순수 JS QR 인코더 (ISO/IEC 18004, 외부 라이브러리 없음)
-├── js/tools/*.js              도구별 스크립트 8개
+├── js/tools/*.js              도구별 스크립트 9개
 ├── favicon.svg / apple-touch-icon.png / og-image.png
 ├── robots.txt / sitemap.xml / ads.txt / site.config.json
 └── scripts/set-base-url.py    기준 URL 일괄 치환 스크립트

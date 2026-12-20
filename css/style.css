@@ -443,3 +443,81 @@ table.cpt tr.hit td.down{color:var(--blue)}
 #cp-quick-card .cp-lab{font-size:13px; font-weight:600; color:var(--quiet)}
 #cp-tbl-card .cp-row{margin-top:0}
 #cp-tbl-card .cp-row .cap{font-size:12.5px}
+
+/* ═══════════ 홈 화면에 추가 (PWA 설치 버튼 · 안내 시트) ═══════════ */
+.inst-home-wrap{display:flex; justify-content:center; padding:0 16px}
+.inst-banner{display:flex; align-items:center; gap:11px; width:100%; max-width:420px; min-height:56px; padding:10px 12px 10px 12px; text-align:left;
+  background:var(--card); color:var(--text); border:1px solid var(--track); border-radius:18px;
+  box-shadow:0 1px 2px rgba(17,24,39,.05), 0 6px 16px rgba(17,24,39,.08); transition:transform .12s ease-out}
+.inst-banner:active{transform:scale(.98)}
+.inst-emoji{flex:none; width:40px; height:40px; border-radius:13px; display:flex; align-items:center; justify-content:center; font-size:21px; line-height:1; background:var(--fill)}
+.inst-banner-txt{flex:1; min-width:0; display:flex; flex-direction:column; gap:1px}
+.inst-banner-txt b{font-size:14.5px; font-weight:800; letter-spacing:-.03em; line-height:1.3}
+.inst-banner-txt small{font-size:12px; font-weight:500; color:var(--quiet); letter-spacing:-.02em; line-height:1.35}
+.inst-chev{flex:none; width:18px; height:18px; color:var(--faint)}
+.inst-pill{display:inline-flex; align-items:center; gap:6px; align-self:flex-start; min-height:38px; padding:0 13px; border-radius:999px;
+  background:var(--card); color:var(--text); border:1px solid var(--track); font-size:12.5px; font-weight:700; letter-spacing:-.02em;
+  box-shadow:0 1px 2px rgba(17,24,39,.05); transition:transform .12s ease-out}
+.inst-pill:active{transform:scale(.96)}
+html.is-standalone [data-install]{display:none !important}
+html.inst-open, html.inst-open body{overflow:hidden}
+
+.inst-root{position:fixed; inset:0; z-index:90; display:flex; align-items:flex-end; justify-content:center}
+.inst-root[hidden]{display:none !important}
+.inst-backdrop{position:absolute; inset:0; background:rgba(8,10,14,.52); -webkit-backdrop-filter:blur(2px); backdrop-filter:blur(2px)}
+.inst-sheet{position:relative; width:100%; max-width:520px; max-height:90dvh; overflow-y:auto; overscroll-behavior:contain; -webkit-overflow-scrolling:touch;
+  background:var(--card); color:var(--text); border-radius:24px 24px 0 0; padding:8px 18px calc(18px + env(safe-area-inset-bottom));
+  box-shadow:0 -10px 40px rgba(0,0,0,.24); animation:inst-up .22s ease-out}
+@keyframes inst-up{from{transform:translateY(26px); opacity:.5} to{transform:translateY(0); opacity:1}}
+.inst-grip{display:block; width:40px; height:5px; border-radius:999px; background:var(--track); margin:2px auto 10px}
+.inst-head{display:flex; align-items:flex-start; justify-content:space-between; gap:10px; margin-bottom:12px}
+.inst-head-txt{min-width:0}
+.inst-kicker{margin:0 0 3px; font-size:12px; font-weight:800; color:var(--blue); letter-spacing:-.01em; line-height:1.3}
+.inst-title{margin:0; font-size:19px; font-weight:800; letter-spacing:-.035em; line-height:1.3}
+.inst-close{flex:none; width:40px; height:40px; margin:-4px -6px 0 0; border-radius:50%; background:var(--fill); color:var(--quiet); display:flex; align-items:center; justify-content:center; transition:transform .12s ease-out}
+.inst-close:active{transform:scale(.94)}
+.inst-tabs{display:grid; grid-template-columns:1fr 1fr; gap:5px; background:var(--fill); border-radius:16px; padding:5px; margin-bottom:14px}
+.inst-tab{min-height:44px; border-radius:12px; font-size:14px; font-weight:800; color:var(--quiet); display:inline-flex; align-items:center; justify-content:center; gap:6px; letter-spacing:-.02em}
+.inst-tab[aria-selected="true"]{background:var(--card); color:var(--text); box-shadow:0 1px 3px rgba(17,24,39,.14), 0 0 0 1px var(--track)}
+.inst-panel-title{margin:0 0 8px; font-size:13px; font-weight:800; color:var(--quiet); letter-spacing:-.02em}
+.inst-steps{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px}
+.inst-step{display:flex; gap:11px; align-items:flex-start; background:var(--fill); border-radius:16px; padding:12px}
+.inst-no{flex:none; width:26px; height:26px; border-radius:50%; background:var(--key); color:var(--on-key); font-size:13px; font-weight:800; display:flex; align-items:center; justify-content:center; margin-top:1px}
+.inst-step-txt{min-width:0; flex:1}
+.inst-step-txt b{display:block; font-size:14.5px; font-weight:800; letter-spacing:-.025em; line-height:1.5}
+.inst-step-txt > span{display:block; margin-top:2px; font-size:12.5px; color:var(--quiet); line-height:1.55}
+.inst-chip{display:inline-flex; align-items:center; gap:4px; padding:1px 8px; border-radius:8px; background:var(--card); border:1px solid var(--track);
+  font-size:12.5px; font-weight:800; color:var(--text); white-space:nowrap; line-height:1.55; vertical-align:baseline}
+.inst-chip svg{width:14px; height:14px; display:inline-block}
+.inst-chip.key{background:var(--key); border-color:transparent; color:var(--on-key); padding:1px 11px}
+.inst-alt{margin-top:10px; padding:12px; border-radius:16px; border:1px dashed var(--track); font-size:12.5px; color:var(--quiet); line-height:1.6}
+.inst-alt b{display:block; color:var(--text); font-size:13px; font-weight:800; margin-bottom:5px; letter-spacing:-.02em}
+.inst-flow{display:flex; flex-wrap:wrap; align-items:center; gap:5px}
+.inst-flow .inst-chip{font-size:12px}
+.inst-flow .inst-sep{color:var(--faint); font-weight:800; font-size:12px}
+.inst-pc-note{margin-top:10px; padding:11px 13px; border-radius:14px; background:var(--fill); font-size:12.5px; color:var(--quiet); line-height:1.6}
+.inst-note{margin:12px 2px 0; font-size:12px; color:var(--faint); line-height:1.55; text-align:center}
+@media (min-width:640px){
+  .inst-root{align-items:center; padding:20px}
+  .inst-sheet{border-radius:24px; padding:18px 20px 20px; max-width:440px; box-shadow:0 20px 60px rgba(0,0,0,.28)}
+  .inst-grip{display:none}
+}
+@media (prefers-color-scheme: dark){
+  .inst-tab[aria-selected="true"]{background:var(--key); color:var(--on-key); box-shadow:none}
+  .inst-chip{background:var(--card); border-color:var(--track)}
+  .inst-chip.key{background:var(--key); border-color:transparent; color:var(--on-key)}
+  .inst-banner{box-shadow:0 1px 2px rgba(0,0,0,.3), 0 6px 16px rgba(0,0,0,.28)}
+}
+
+/* ── 딱툴 홈: 3×3 아이콘 그리드를 건드리지 않는 컴팩트 설치 배너 ── */
+.home-view > .inst-home-wrap{max-width:720px; margin:0 auto 18px}
+@media (min-width:680px){
+  .home-view{padding-top:32px}
+  .home-view .launcher{padding-top:26px}
+  .home-view .app{padding-bottom:24px}
+  .home-view > .inst-home-wrap{margin-top:0; margin-bottom:14px}
+}
+@media (max-height:740px) and (max-width:679px){
+  .home-view > .inst-home-wrap{margin-bottom:12px}
+  .inst-banner{min-height:52px; padding:8px 11px}
+}

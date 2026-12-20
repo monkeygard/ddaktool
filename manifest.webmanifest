@@ -1,0 +1,20 @@
+{
+  "name": "딱툴 — 매일 쓰는 무료 도구 9개",
+  "short_name": "딱툴",
+  "description": "글자수 세기, 퍼센트 계산, 복리·원금 회복, 디데이, 사다리타기, 만 나이, 시급 계산, QR코드, 사진 줄이기까지 매일 쓰는 무료 도구 9가지.",
+  "lang": "ko",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F7F9",
+  "theme_color": "#F6F7F9",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
